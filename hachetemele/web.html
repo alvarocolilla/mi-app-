@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Buzzinga!</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" as="image" href="assets/golden_freddy.png">
+</head>
+
+<body>
+
+    <img id="golden-freddy" src="assets/golden_freddy.png" alt="">
+
+    <!-- Marcador -->
+    <section id="scoreboard">
+        <div class="score">
+            <span>Intentos</span>
+            <span id="attempts">0</span>
+        </div>
+
+    </section>
+
+    <!-- Área de juego -->
+    <main id="game-area">
+
+        <img
+            id="fly"
+            src="assets/superfly.png"
+            alt="Mosca"
+        >
+
+        <!-- Imagen de Sheldon -->
+        <div id="bazinga-overlay">
+            <img
+                src="assets/bazinga.png"
+                alt="Sheldon Cooper"
+            >
+            <h2>¡BAZINGA!</h2>
+        </div>
+
+    </main>
+
+
+
+    
+    <script src="jabba.js"></script>
+
+
+</body>
+
+</html>
